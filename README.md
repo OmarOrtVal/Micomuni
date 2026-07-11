@@ -1,2 +1,1 @@
-# Mi-Comunidad-Web
-Pagina Web de un monumento historico
+# Plantilla de pagina web informativa
